@@ -1,0 +1,5 @@
+console.log("My name is Prince.")
+console.log("I am 22 years old.")
+console.log("My home country is kenya.")
+console.log("My favourite food is Chapati,Stew and Pilau.")
+console.log("I have found that learning Javascript is interesting.")
